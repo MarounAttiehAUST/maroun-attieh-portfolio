@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maroun Attieh | MTE Teacher at AUST</title>
+<meta name="description" content="Maroun Attieh, MTE Teacher and Technical & Administrative Officer at the American University of Science and Technology (AUST).">
+<style>
+  :root {
+    --accent: #1f4fd8;
+    --accent-soft: #eef2fd;
+    --ink: #10141f;
+    --body: #414a5c;
+    --muted: #6b7486;
+    --line: #e4e7ee;
+    --bg: #ffffff;
+    --bg-alt: #f8f9fb;
+    --radius: 14px;
+    --wrap: 1040px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--body);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 { color: var(--ink); line-height: 1.15; margin: 0; text-wrap: balance; }
+  p { margin: 0 0 1.1em; }
+  a { color: var(--accent); }
+  a:focus-visible, .btn:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.9);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 62px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .mark {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .nav ul {
+    display: flex;
+    gap: 4px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .nav ul a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--body);
+    text-decoration: none;
+  }
+  .nav ul a:hover { color: var(--accent); background: var(--accent-soft); }
+
+  /* ---------- Sections ---------- */
+  section { padding: 88px 0; }
+  section.alt { background: var(--bg-alt); border-block: 1px solid var(--line); }
+
+  .label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h2 { font-size: clamp(28px, 4vw, 38px); letter-spacing: -0.02em; margin-bottom: 36px; }
+
+  /* ---------- Hero ---------- */
+  .hero { padding: 104px 0 96px; }
+  .hero h1 {
+    font-size: clamp(42px, 8vw, 76px);
+    letter-spacing: -0.035em;
+    margin-bottom: 18px;
+  }
+  .hero h1 span { color: var(--accent); }
+  .role {
+    font-size: clamp(19px, 2.6vw, 24px);
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 14px;
+  }
+  .lede { max-width: 58ch; font-size: 18px; margin-bottom: 32px; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 22px;
+    border: 1.5px solid var(--accent);
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(31, 79, 216, 0.18); }
+  .btn.ghost:hover { background: var(--accent-soft); }
+
+  /* ---------- About ---------- */
+  .about { display: grid; grid-template-columns: 1.7fr 1fr; gap: 48px; align-items: start; }
+  .about p:last-child { margin-bottom: 0; }
+  .facts {
+    margin: 0;
+    padding: 6px 24px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .facts div { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .facts div:last-child { border-bottom: 0; }
+  .facts dt {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .facts dd { margin: 4px 0 0; font-weight: 600; color: var(--ink); line-height: 1.4; }
+
+  /* ---------- Projects ---------- */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card {
+    display: flex;
+    flex-direction: column;
+    padding: 26px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 14px 30px rgba(16, 20, 31, 0.08);
+  }
+  .card .num {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 20px;
+    border-radius: 11px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .card h3 { font-size: 21px; margin-bottom: 8px; }
+  .card p { font-size: 16px; color: var(--muted); margin-bottom: 20px; }
+  .card .more { margin-top: auto; font-size: 15px; font-weight: 600; color: var(--accent); }
+
+  /* ---------- Skills ---------- */
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 30px; }
+  .skill {
+    padding: 24px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+  }
+  .skill h3 { font-size: 19px; margin-bottom: 6px; }
+  .skill p { margin: 0; font-size: 15.5px; color: var(--muted); }
+  .also { font-size: 14px; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; margin: 0; padding: 0; }
+  .chips li {
+    padding: 7px 15px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--bg);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  /* ---------- Contact ---------- */
+  .contact-intro { max-width: 56ch; margin-bottom: 32px; }
+  .links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .link {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--bg);
+    text-decoration: none;
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .link:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 26px rgba(16, 20, 31, 0.07);
+  }
+  .link svg {
+    flex: none;
+    width: 46px;
+    height: 46px;
+    padding: 11px;
+    border-radius: 12px;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .link span { min-width: 0; }
+  .link strong { display: block; color: var(--ink); font-size: 16px; }
+  .link small { display: block; color: var(--muted); font-size: 14.5px; overflow-wrap: anywhere; }
+
+  footer {
+    padding: 28px 0;
+    border-top: 1px solid var(--line);
+    font-size: 14.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    .about { grid-template-columns: 1fr; gap: 32px; }
+    .cards, .skills, .links { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    section { padding: 60px 0; }
+    .hero { padding: 60px 0 64px; }
+    .wrap { padding: 0 20px; }
+    .nav { flex-direction: column; align-items: flex-start; gap: 2px; padding-top: 10px; padding-bottom: 6px; }
+    .nav ul { width: 100%; margin-left: -10px; overflow-x: auto; }
+    .nav ul a { padding: 8px 10px; font-size: 14.5px; }
+    html { scroll-padding-top: 104px; }
+    .btn { flex: 1 1 100%; justify-content: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">MA</span>Maroun Attieh</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="label">Mechatronics · Robotics · Automation</span>
+      <h1>Maroun <span>Attieh</span></h1>
+      <p class="role">MTE Teacher at AUST</p>
+      <p class="lede">I teach and support Mechatronics Engineering at the American University of Science and Technology, helping students grow into the next generation of engineers and innovators.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="#projects">View projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <span class="label">About</span>
+      <h2>Engineering, teaching, and keeping things running</h2>
+      <div class="about">
+        <div>
+          <p>At the American University of Science and Technology (AUST), I serve as a Technical &amp; Administrative Officer within the Faculty of Engineering, leveraging my grounding in mechatronics and technical skills such as HTML, CSS, and cPanel to support academic and operational excellence. In my concurrent role as an Academic Assistant, I contribute to the intellectual growth of students in the fields of Mechatronics, Robotics, and Automation Engineering.</p>
+          <p>I have completed my Master’s degree in Mechatronics Engineering, Robotics, and Automation Engineering at AUST, a milestone that strengthens both my academic foundation and professional capabilities. This achievement aligns with my commitment to advancing in engineering and technology while fostering an environment that empowers future innovators.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Roles</dt><dd>Technical &amp; Administrative Officer<br>Academic Assistant</dd></div>
+          <div><dt>Faculty</dt><dd>Faculty of Engineering, AUST</dd></div>
+          <div><dt>Education</dt><dd>Master’s in Mechatronics, Robotics &amp; Automation Engineering</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="wrap">
+      <span class="label">Projects</span>
+      <h2>Selected work</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>p1</h3>
+          <p>Project description coming soon.</p>
+          <span class="more">Details soon</span>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>p2</h3>
+          <p>Project description coming soon.</p>
+          <span class="more">Details soon</span>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>p3</h3>
+          <p>Project description coming soon.</p>
+          <span class="more">Details soon</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="alt">
+    <div class="wrap">
+      <span class="label">Skills</span>
+      <h2>What I work with</h2>
+      <div class="skills">
+        <div class="skill">
+          <h3>AI Agents</h3>
+          <p>Designing and using agents that plan and carry out multi-step tasks.</p>
+        </div>
+        <div class="skill">
+          <h3>Claude Code</h3>
+          <p>Building and maintaining software with Anthropic’s coding agent.</p>
+        </div>
+        <div class="skill">
+          <h3>Codex</h3>
+          <p>Agentic coding and automation with OpenAI’s Codex.</p>
+        </div>
+      </div>
+      <p class="also">Also</p>
+      <ul class="chips">
+        <li>Mechatronics</li>
+        <li>Robotics</li>
+        <li>Automation</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>cPanel</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap">
+      <span class="label">Contact</span>
+      <h2>Let’s connect</h2>
+      <p class="contact-intro">Questions about courses, projects, or collaboration? Email is the fastest way to reach me.</p>
+      <div class="links">
+        <a class="link" href="mailto:mattieh@aust.edu.lb">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span><strong>Email</strong><small>mattieh@aust.edu.lb</small></span>
+        </a>
+        <a class="link" href="https://github.com/MarounAttiehAUST" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+          <span><strong>GitHub</strong><small>MarounAttiehAUST</small></span>
+        </a>
+        <a class="link" href="https://lb.linkedin.com/in/attiehm" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.83v1.54h.05c.53-1 1.84-1.79 3.62-1.79 3.87 0 4.5 2.4 4.5 5.52V21h-4v-5.3c0-1.26-.02-2.89-1.75-2.89s-2.02 1.37-2.02 2.8V21h-4V9.75z"/></svg>
+          <span><strong>LinkedIn</strong><small>in/attiehm</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Maroun Attieh · American University of Science and Technology</div>
+</footer>
+
+</body>
+</html>
